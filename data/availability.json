@@ -1,0 +1,231 @@
+{
+ "_help": "Sales team: change 'status' to available, reserved or sold, or edit 'price' (EUR, VAT excluded). Save, and the website updates on next load. Do not change 'home'.",
+ "updated": "2026-11-04",
+ "homes": [
+  {
+   "home": 1,
+   "status": "sold",
+   "price": 469463
+  },
+  {
+   "home": 2,
+   "status": "sold",
+   "price": 384429
+  },
+  {
+   "home": 3,
+   "status": "sold",
+   "price": 332999
+  },
+  {
+   "home": 4,
+   "status": "available",
+   "price": 372669
+  },
+  {
+   "home": 5,
+   "status": "available",
+   "price": 375876
+  },
+  {
+   "home": 6,
+   "status": "available",
+   "price": 452536
+  },
+  {
+   "home": 7,
+   "status": "sold",
+   "price": 475885
+  },
+  {
+   "home": 8,
+   "status": "sold",
+   "price": 296035
+  },
+  {
+   "home": 9,
+   "status": "sold",
+   "price": 297235
+  },
+  {
+   "home": 10,
+   "status": "sold",
+   "price": 364000
+  },
+  {
+   "home": 11,
+   "status": "sold",
+   "price": 297085
+  },
+  {
+   "home": 12,
+   "status": "available",
+   "price": 460885
+  },
+  {
+   "home": 13,
+   "status": "available",
+   "price": 599000
+  },
+  {
+   "home": 14,
+   "status": "available",
+   "price": 462000
+  },
+  {
+   "home": 15,
+   "status": "sold",
+   "price": 423856
+  },
+  {
+   "home": 16,
+   "status": "sold",
+   "price": 410162
+  },
+  {
+   "home": 17,
+   "status": "sold",
+   "price": 412163
+  },
+  {
+   "home": 18,
+   "status": "available",
+   "price": 575000
+  },
+  {
+   "home": 19,
+   "status": "available",
+   "price": 357543
+  },
+  {
+   "home": 20,
+   "status": "sold",
+   "price": 329259
+  },
+  {
+   "home": 21,
+   "status": "available",
+   "price": 365791
+  },
+  {
+   "home": 22,
+   "status": "sold",
+   "price": 330269
+  },
+  {
+   "home": 23,
+   "status": "sold",
+   "price": 408075
+  },
+  {
+   "home": 24,
+   "status": "sold",
+   "price": 318302
+  },
+  {
+   "home": 25,
+   "status": "sold",
+   "price": 307850
+  },
+  {
+   "home": 26,
+   "status": "sold",
+   "price": 338794
+  },
+  {
+   "home": 27,
+   "status": "sold",
+   "price": 314599
+  },
+  {
+   "home": 28,
+   "status": "sold",
+   "price": 416500
+  },
+  {
+   "home": 29,
+   "status": "available",
+   "price": 499950
+  },
+  {
+   "home": 30,
+   "status": "available",
+   "price": 440581
+  },
+  {
+   "home": 31,
+   "status": "available",
+   "price": 491686
+  },
+  {
+   "home": 32,
+   "status": "available",
+   "price": 458881
+  },
+  {
+   "home": 33,
+   "status": "sold",
+   "price": 474518
+  },
+  {
+   "home": 34,
+   "status": "available",
+   "price": 443596
+  },
+  {
+   "home": 35,
+   "status": "available",
+   "price": 361326
+  },
+  {
+   "home": 36,
+   "status": "sold",
+   "price": 341278
+  },
+  {
+   "home": 37,
+   "status": "available",
+   "price": 545700
+  },
+  {
+   "home": 38,
+   "status": "sold",
+   "price": 419875
+  },
+  {
+   "home": 39,
+   "status": "sold",
+   "price": 322939
+  },
+  {
+   "home": 40,
+   "status": "sold",
+   "price": 304950
+  },
+  {
+   "home": 41,
+   "status": "sold",
+   "price": 388542
+  },
+  {
+   "home": 42,
+   "status": "available",
+   "price": 524296
+  },
+  {
+   "home": 43,
+   "status": "available",
+   "price": 477426
+  },
+  {
+   "home": 44,
+   "status": "sold",
+   "price": 410856
+  },
+  {
+   "home": 45,
+   "status": "available",
+   "price": 564696
+  }
+ ]
+}
